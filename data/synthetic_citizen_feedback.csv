@@ -1,0 +1,1001 @@
+Ticket_ID,Citizen_Name,Date_Submitted,Scheme_Name,Citizen_Feedback,True_Sentiment
+1001,Yasti Pandey,2026-05-01,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1002,Gagan Wason,2025-10-01,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1003,Champak Khosla,2026-01-24,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1004,Oviya Wagle,2025-09-22,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1005,Praneel Butala,2026-01-15,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1006,George Chawla,2025-11-02,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1007,Kevin Jhaveri,2025-10-09,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1008,Simon Deshpande,2025-07-26,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1009,Riya Mahajan,2026-04-29,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1010,Girindra Atwal,2025-10-20,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1011,Kala Prabhakar,2026-04-30,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1012,Faraj Bhat,2025-11-15,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1013,Falak Sampath,2025-10-14,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1014,Mugdha Modi,2025-11-15,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1015,Nilima Bail,2026-02-13,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1016,Unni Kapadia,2026-03-07,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1017,Lakshmi Bath,2025-08-10,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1018,Naksh Parekh,2025-06-04,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1019,Siddharth Banerjee,2026-03-07,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1020,Fitan Bhalla,2025-07-30,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1021,Urvashi Prabhu,2025-11-06,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1022,Aarna Lala,2025-08-07,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1023,Lajita Madan,2025-06-25,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1024,Triveni Bhatnagar,2025-05-25,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1025,Gaurang Singhal,2025-07-27,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1026,Nachiket Sodhi,2026-03-21,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1027,Max Oak,2025-07-30,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1028,Yashawini Dalal,2025-10-24,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1029,Turvi Kar,2026-03-18,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1030,Wyatt Pandit,2025-08-20,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1031,Nilima Wagle,2026-01-22,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1032,Kavya Bhatnagar,2025-08-04,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1033,Anya Luthra,2025-11-29,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1034,Ojasvi Buch,2025-08-27,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1035,Sai Parsa,2025-08-05,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1036,Harinakshi Raval,2025-07-24,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1037,Theodore Sani,2026-05-06,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1038,Charvi Taneja,2026-03-29,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1039,Ishita Sahni,2026-01-06,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1040,Aarnav Lad,2025-07-28,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1041,Leena Raj,2026-05-05,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1042,Vihaan Hora,2025-09-11,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1043,Aachal Prabhakar,2026-03-23,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1044,Ronith Desai,2025-06-06,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1045,Janya Tak,2026-04-26,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1046,Ikshita Chaudry,2025-10-02,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1047,Bhavini Kuruvilla,2025-06-01,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1048,Januja Saxena,2025-05-26,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1049,Agastya Dash,2025-08-05,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1050,Lekha Raju,2025-07-11,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1051,Veer Anne,2026-02-15,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1052,Bhavini Hayre,2026-04-08,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1053,Kiaan Pandya,2026-05-13,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1054,Wridesh Ranganathan,2026-02-21,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1055,Elijah Raja,2026-04-13,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1056,Vinaya Lal,2025-10-15,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1057,Gopal Nigam,2026-02-13,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1058,Suhani Sahni,2026-01-24,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1059,Aditya Shenoy,2025-07-31,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1060,Nisha Pandit,2025-11-25,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1061,Deepa Lal,2025-06-15,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1062,Champak Mannan,2026-04-20,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1063,Max Malhotra,2025-06-02,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1064,Ucchal Mand,2025-10-15,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1065,Vasatika Misra,2026-01-29,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1066,Ladli Tata,2025-12-31,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1067,Prisha Badal,2026-01-23,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1068,Bhavani Viswanathan,2026-05-21,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1069,Gagan Mandal,2026-03-07,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1070,Qushi Kumar,2026-04-05,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1071,Samesh Dhawan,2025-10-11,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1072,Mekhala Sule,2025-08-13,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1073,Kiaan Parikh,2026-02-24,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1074,Januja Pingle,2026-02-13,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1075,Ria Chopra,2026-01-16,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1076,Ojasvi Mohan,2025-06-13,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1077,Pavani Panchal,2026-01-09,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1078,Aashi Chawla,2025-06-14,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1079,Yatin Kant,2025-07-26,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1080,Dalbir Ganesh,2026-01-28,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1081,Ikshita Rama,2026-01-08,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1082,Dhruv Sachdeva,2025-06-13,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1083,Krishna Goswami,2026-02-01,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1084,Oliver Grewal,2025-11-26,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1085,Charan Prasad,2025-06-14,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1086,Raksha Mital,2025-10-27,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1087,Lakshit Shan,2025-06-03,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1088,Dalbir Zacharia,2025-12-01,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1089,Ojas Shankar,2025-09-20,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1090,Ojas Bath,2025-09-24,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1091,Jeremiah Master,2026-05-21,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1092,Anya Virk,2025-08-20,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1093,Yashodhara Bassi,2026-04-10,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1094,Radhika Dhillon,2026-05-22,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1095,Sanya Narayanan,2025-08-09,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1096,Jalsa Baria,2025-11-29,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1097,Henry Prabhakar,2026-02-22,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1098,Madhavi Dass,2025-10-27,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1099,Yagnesh Mangat,2025-10-09,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1100,Hemal Nanda,2025-05-26,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1101,Girindra Manda,2025-08-01,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1102,Nihal Dhaliwal,2025-12-26,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1103,Kabir Bhattacharyya,2025-12-11,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1104,Mitesh Bains,2025-10-24,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1105,Amol Jaggi,2026-04-12,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1106,Raksha Raja,2026-04-13,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1107,Gaurav Kumar,2025-10-31,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1108,Urvashi Barad,2025-09-04,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1109,Inaya Shere,2025-11-06,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1110,Rachana Borra,2025-08-06,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1111,Henry Dube,2026-01-29,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1112,Tripti Bansal,2025-11-01,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1113,Vyanjana Modi,2025-12-25,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1114,Pratyush Pandey,2025-10-25,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1115,Priya Chaudry,2026-04-15,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1116,Yasti Peri,2026-04-17,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1117,Yashawini Tata,2025-07-15,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1118,Maanav Pall,2026-01-22,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1119,Zarna Salvi,2025-08-02,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1120,Kai Sachdeva,2025-12-20,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1121,Laksh Wagle,2026-01-25,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1122,Patrick Deep,2026-03-14,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1123,Damyanti Srivastava,2026-02-15,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1124,Mahika Chaudhuri,2026-03-16,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1125,Jairaj Batta,2025-07-29,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1126,Falak Lal,2025-08-24,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1127,Advaith Badal,2026-04-13,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1128,Qarin Mitter,2025-08-26,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1129,Kamya Shenoy,2025-08-28,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1130,Krisha Bhandari,2025-08-08,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1131,Chanakya Nigam,2026-04-09,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1132,Girindra Bhatnagar,2025-06-12,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1133,Yashodhara Baria,2025-10-12,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1134,Owen Golla,2025-07-10,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1135,Samar Wagle,2025-06-02,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1136,Rohan Nagy,2026-01-04,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1137,Ekapad Sandal,2025-10-09,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1138,Warhi Gala,2026-04-05,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1139,Indira Kibe,2025-10-02,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1140,Kala Bansal,2025-09-12,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1141,Ikshita Gill,2025-08-21,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1142,Yashasvi Bajwa,2026-01-24,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1143,Amaira Garg,2025-06-28,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1144,Hardik Lanka,2026-02-18,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1145,Vaishnavi Deshmukh,2026-03-18,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1146,Falguni Pall,2025-12-09,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1147,Timothy Keer,2026-05-02,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1148,Mugdha Gara,2025-11-22,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1149,Omisha Natarajan,2025-09-09,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1150,Owen Gokhale,2025-12-11,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1151,Lavanya Sathe,2025-08-16,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1152,Lipika Bhakta,2026-02-12,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1153,Abhimanyu Mangal,2025-08-25,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1154,Ekaja Varghese,2025-11-16,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1155,Shravya Amble,2026-02-16,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1156,Irya Sen,2026-04-28,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1157,Charan Chad,2025-09-23,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1158,Sara Cherian,2025-08-15,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1159,Deepa Toor,2026-02-25,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1160,Chakradhar Acharya,2025-08-29,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1161,Geetika Dubey,2025-10-10,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1162,Ekani Rana,2026-04-16,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1163,Ranveer Ranganathan,2026-01-22,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1164,Faras Swamy,2025-09-30,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1165,Tejas Bava,2025-06-29,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1166,Jack Loyal,2025-08-28,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1167,Leena Mody,2026-01-20,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1168,Andrew Sangha,2025-06-04,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1169,Aashi Amble,2025-11-15,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1170,Aahana Gade,2025-10-22,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1171,Anusha Brar,2025-07-10,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1172,Urmi Bumb,2026-05-04,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1173,Anjali Sama,2026-04-18,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1174,Samaksh Dora,2026-02-21,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1175,Upkaar Vora,2026-01-03,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1176,Christopher Loyal,2025-08-15,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1177,Hemal Dalal,2025-07-25,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1178,Amrita Chhabra,2026-04-15,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1179,Tanish Lall,2025-07-15,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1180,Eesha Tiwari,2025-09-30,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1181,Urmi Pandit,2025-11-10,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1182,Gabriel Deo,2025-12-13,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1183,Dhruv Konda,2025-09-12,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1184,Neha Pathak,2026-02-11,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1185,Netra Toor,2025-11-22,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1186,Jhalak Sidhu,2025-08-10,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1187,Isha Vora,2025-12-02,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1188,Dipta Dara,2026-04-03,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1189,Gagan Gill,2025-10-30,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1190,Bhavani Parmar,2025-10-30,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1191,Wyatt Mohan,2025-06-27,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1192,Yauvani Kalla,2025-12-09,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1193,Pranit Sachar,2025-11-20,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1194,Parth Devan,2025-12-01,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1195,Ryan Dara,2026-01-31,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1196,Tejas Brar,2026-02-02,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1197,Yagnesh Raman,2025-07-18,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1198,Zashil Thaker,2025-09-20,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1199,Lajita Sharma,2025-08-11,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1200,Xalak Sachdeva,2026-03-06,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1201,George Atwal,2025-11-06,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1202,Saanvi Sandhu,2025-11-09,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1203,Ria Boase,2025-07-29,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1204,Brinda Dhingra,2025-11-03,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1205,Reva Garg,2026-01-02,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1206,Hema Babu,2025-10-31,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1207,Kala Parsa,2025-09-29,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1208,Sara Kapoor,2025-09-30,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1209,Rehaan Balakrishnan,2026-02-22,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1210,Indali Sharma,2025-12-26,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1211,Ekbal Atwal,2025-10-03,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1212,Patrick Ramachandran,2025-12-23,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1213,Niharika Bandi,2025-07-12,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1214,Samar Manda,2025-06-19,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1215,Benjamin Dash,2026-01-02,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1216,Sachi Agarwal,2025-08-23,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1217,Hemani Wagle,2025-07-14,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1218,Abhiram Ravi,2025-11-12,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1219,Pranit Rai,2025-10-16,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1220,Liam Dubey,2025-11-18,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1221,Inaya Desai,2025-12-10,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1222,Darika Patla,2025-08-11,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1223,Pratyush Balan,2025-08-08,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1224,Zarna Das,2025-06-17,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1225,Abha Shan,2025-09-22,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1226,Rushil Sama,2025-09-19,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1227,Ekantika Behl,2025-12-08,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1228,Agastya Kara,2025-09-04,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1229,Abeer Das,2026-03-26,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1230,Arin Samra,2026-04-13,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1231,Guneet Sarkar,2026-01-28,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1232,Jacob Wadhwa,2026-03-25,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1233,Krisha Sachdeva,2025-12-01,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1234,Widisha Kala,2026-03-08,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1235,Pallavi Kala,2025-07-25,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1236,Urvi Khosla,2026-04-03,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1237,Reva Bhattacharyya,2025-10-07,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1238,Vritti Arya,2026-01-10,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1239,Geetika Jhaveri,2025-09-13,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1240,Eshana Raju,2025-07-28,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1241,Kamala Vyas,2025-07-05,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1242,Urvashi Tak,2026-05-18,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1243,Sarthak Vasa,2025-07-01,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1244,Balvan Chauhan,2026-01-26,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1245,Indali Divan,2025-06-15,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1246,Vivaan Buch,2026-03-12,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1247,Vihaan Khanna,2025-06-15,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1248,George Dani,2025-09-21,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1249,Ishani Kale,2026-03-22,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1250,Oni Hans,2026-04-22,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1251,Anya Padmanabhan,2025-09-30,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1252,Aarnav Sami,2025-11-05,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1253,Zansi Ravel,2026-03-20,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1254,Luke Buch,2025-09-03,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1255,Lekha Radhakrishnan,2025-11-28,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1256,Sanya Krishnamurthy,2025-06-23,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1257,Azaan Kulkarni,2026-03-21,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1258,Shaurya Doctor,2026-02-10,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1259,Faqid Dutta,2025-10-17,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1260,Yashodhara Chakraborty,2026-02-03,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1261,Hemal Aurora,2026-02-18,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1262,Sanaya Contractor,2025-09-09,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1263,Falak Trivedi,2025-12-01,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1264,Harish Dar,2026-04-04,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1265,Viraj Walia,2025-09-25,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1266,Rushil Dugar,2025-08-09,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1267,Ucchal Mutti,2025-08-17,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1268,Ayush Ramaswamy,2025-12-12,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1269,Gavin Saraf,2025-12-08,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1270,Radha Srinivas,2025-09-01,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1271,Sanaya Vohra,2025-07-12,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1272,Ira Hayer,2025-06-23,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1273,Girindra Bumb,2026-01-21,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1274,Gagan Hans,2025-10-03,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1275,Baghyawati Lalla,2025-08-15,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1276,Anamika Chadha,2025-10-13,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1277,Panini Ray,2026-04-24,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1278,Anika Kothari,2025-10-18,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1279,Ekta Chaudhary,2025-11-17,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1280,Gaurangi Mohan,2026-05-09,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1281,Samaksh Pradhan,2026-03-14,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1282,Chakradhar Char,2026-04-25,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1283,Ishaan Tata,2025-08-10,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1284,Jairaj Sha,2026-01-31,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1285,Zehaan Raju,2026-01-28,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1286,Falak Joshi,2026-03-29,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1287,Ishaan Chaudhari,2025-11-20,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1288,Dhruv Hora,2025-07-14,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1289,Amrita Loke,2025-05-30,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1290,Girish Mangal,2025-10-04,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1291,Parth Sarma,2026-05-16,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1292,Gavin Kar,2025-12-08,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1293,Falan Ramachandran,2025-08-06,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1294,Sanya Thakur,2025-11-20,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1295,Manbir Chaudhary,2025-07-01,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1296,Chatresh Deep,2026-04-09,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1297,Balendra Sridhar,2026-02-14,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1298,Idika Dhawan,2025-08-20,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1299,Krish Kanda,2026-05-20,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1300,Sneha Bala,2025-08-06,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1301,Banjeet Bassi,2026-02-10,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1302,Champak Ratti,2025-06-18,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1303,Rehaan Wali,2025-06-01,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1304,Aadhya Thakur,2026-04-11,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1305,Unni Bora,2026-03-08,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1306,Chandresh Kothari,2025-11-17,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1307,Joshua Wagle,2026-05-12,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1308,Diya Baral,2025-06-09,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1309,Luke Chakraborty,2025-09-02,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1310,Aadi Tank,2025-06-24,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1311,Andrew Gole,2026-03-21,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1312,Faraj Kapoor,2026-04-20,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1313,Irya Goyal,2025-11-20,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1314,Tanveer Agate,2025-06-05,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1315,Gaurang Randhawa,2025-11-03,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1316,Charvi Hayer,2025-07-25,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1317,Fitan Brar,2025-07-18,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1318,Dhruv Balan,2026-01-02,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1319,Yoshita Chanda,2026-05-11,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1320,Hiral Reddy,2026-02-26,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1321,Patrick Padmanabhan,2025-12-20,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1322,Krisha Menon,2026-01-10,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1323,Chasmum Balakrishnan,2025-10-13,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1324,Vasana Sule,2025-09-22,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1325,Samaksh Dar,2026-03-04,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1326,Sanya Kashyap,2026-03-18,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1327,Leena Ahuja,2025-08-14,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1328,Chaman Parmar,2026-03-30,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1329,Baghyawati Krishnamurthy,2025-11-27,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1330,George Grewal,2026-03-23,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1331,Lopa Puri,2026-01-09,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1332,Yahvi Shetty,2025-09-23,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1333,Hemal Dass,2025-06-06,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1334,Isaiah Magar,2025-06-24,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1335,Lucky Kala,2026-04-29,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1336,Jagrati D’Alia,2025-06-07,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1337,Saanvi Bhatti,2025-10-14,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1338,Benjamin Nagarajan,2025-10-10,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1339,Riya Dixit,2026-03-05,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1340,Neel Comar,2026-01-18,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1341,Aarnav Thakkar,2026-05-07,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1342,Chakradev Vala,2025-11-22,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1343,Upma Shenoy,2025-07-20,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1344,Yutika Dhar,2025-08-21,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1345,Ekantika Dutta,2025-07-30,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1346,Amara Cheema,2025-10-02,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1347,Chaitaly Pant,2025-10-30,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1348,Zayan Rana,2026-01-21,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1349,Idika Handa,2026-02-01,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1350,Eshana Bajwa,2026-02-26,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1351,Jagvi Seshadri,2025-10-11,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1352,Watika Anne,2025-06-10,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1353,Sanaya Issac,2026-05-17,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1354,Diya Sahota,2025-10-09,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1355,Libni Bhatia,2026-04-25,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1356,Deepa Mannan,2025-09-27,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1357,Sanaya Devi,2025-11-27,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1358,Devansh Buch,2025-08-13,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1359,Nitesh Sachdeva,2026-04-03,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1360,Anirudh Minhas,2025-11-24,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1361,Watika Sachdeva,2025-08-08,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1362,Kritika Reddy,2025-08-03,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1363,Patrick Tak,2026-01-06,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1364,Victor Kar,2026-01-27,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1365,Advay Sharma,2025-12-29,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1366,Samar Chand,2025-08-21,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1367,Tanmayi Pingle,2026-04-28,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1368,Radha Saini,2026-03-14,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1369,Aarna Chauhan,2026-02-17,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1370,Januja Sagar,2025-08-13,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1371,Ganga Randhawa,2025-10-21,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1372,Ladli Khanna,2026-04-29,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1373,Jalsa Puri,2026-04-25,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1374,Elijah Mody,2026-03-29,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1375,Hardik Shah,2026-05-21,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1376,Quincy Badami,2026-03-10,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1377,Ojas Mohan,2025-07-12,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1378,Girish Sant,2025-07-27,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1379,Gagan Bir,2025-07-16,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1380,Zansi Om,2025-12-10,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1381,Balveer Ravel,2026-01-30,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1382,Parth Cheema,2026-04-25,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1383,Ojasvi Chaudhary,2026-02-16,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1384,Aradhana Dani,2026-04-13,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1385,Ekbal Bhagat,2025-06-19,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1386,Jackson Ramachandran,2025-10-10,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1387,Sanya Bhat,2025-09-20,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1388,Nandini Saxena,2025-07-17,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1389,Netra Bala,2025-12-11,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1390,Simon Wali,2026-03-03,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1391,Chandresh Salvi,2026-01-29,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1392,Mason Khalsa,2025-12-19,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1393,Isha Mahajan,2025-07-21,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1394,Nisha Goda,2026-05-07,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1395,Gagan Sachdev,2026-04-05,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1396,Mekhala Halder,2025-10-03,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1397,Warda Murty,2026-01-12,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1398,Mohammed Batra,2025-06-11,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1399,Unni Mani,2026-05-19,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1400,Vedhika Ram,2026-02-02,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1401,Eesha Nagar,2026-05-09,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1402,Ishani Thakkar,2026-04-25,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1403,Omya Hari,2026-02-07,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1404,David Padmanabhan,2025-10-24,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1405,Tanmayi Nagi,2026-02-09,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1406,Jagvi Khurana,2025-11-16,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1407,Vansha Sunder,2025-07-15,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1408,Jeet Kothari,2026-02-01,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1409,Reva Peri,2026-03-24,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1410,Upma Mann,2026-04-24,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1411,Benjamin Natt,2026-03-07,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1412,Oviya Jaggi,2026-04-27,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1413,Hemal Krish,2025-09-07,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1414,Aarini Dixit,2025-06-18,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1415,Gauri Tandon,2025-10-24,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1416,Januja Wali,2025-07-15,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1417,Saanvi Raman,2026-03-10,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1418,Chanchal Badami,2025-09-24,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1419,Ranbir Chopra,2025-11-26,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1420,Azaan Parmer,2025-07-05,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1421,Ishanvi Mitter,2025-07-29,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1422,Bimala Bandi,2026-01-18,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1423,Tara Chakraborty,2025-09-03,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1424,Nirja Issac,2025-07-19,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1425,Champak Doctor,2026-05-05,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1426,Ansh Narasimhan,2025-12-01,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1427,Amaira Sandal,2026-03-18,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1428,Bhavani Malhotra,2025-09-23,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1429,Saumya Nigam,2025-07-09,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1430,Harish Khalsa,2025-07-14,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1431,Amol Manne,2025-10-12,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1432,Nilima Kalla,2026-05-08,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1433,Dominic Chaudhry,2025-12-22,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1434,Pushti Banik,2026-02-13,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1435,Pranit Goda,2025-07-05,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1436,Zarna Srivastava,2026-01-27,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1437,Warinder Shan,2025-10-19,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1438,Ishita Barad,2026-03-22,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1439,Yadavi Ranganathan,2025-05-27,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1440,Qushi Dhar,2025-06-22,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1441,Anvi Chandra,2025-05-27,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1442,Raagini Barman,2025-09-23,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1443,Anvi Master,2026-03-03,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1444,Abhimanyu Sharma,2026-01-23,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1445,Damyanti Shroff,2025-10-31,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1446,Amol Bhakta,2025-09-24,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1447,Sai Bir,2025-12-05,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1448,Mohammed Lal,2026-05-07,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1449,Mahika Kar,2026-03-16,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1450,Onkar Chandra,2025-09-04,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1451,Balvan Buch,2026-04-20,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1452,Qushi Sachdeva,2025-09-22,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1453,Charita Krish,2025-10-26,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1454,Chakrika Comar,2025-12-12,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1455,Samesh Krishna,2025-11-18,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1456,Tamanna Saran,2025-10-23,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1457,Turvi Bhattacharyya,2025-06-02,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1458,Vrinda Sankar,2025-08-09,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1459,Gaurav Kapur,2026-03-15,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1460,Rachita Dar,2025-12-30,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1461,Pratyush Sanghvi,2025-06-12,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1462,Aachal Goel,2025-10-17,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1463,Tara Sarma,2025-10-10,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1464,Rehaan Kanda,2025-12-30,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1465,Chaman Iyer,2026-05-13,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1466,Advaith Mishra,2025-12-01,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1467,Oeshi Shah,2025-08-18,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1468,Rachit Barad,2026-04-22,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1469,Kala Subramaniam,2025-11-17,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1470,Upkaar Pandya,2025-12-21,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1471,Om Rama,2025-11-14,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1472,Abdul Mand,2026-02-03,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1473,Ansh Sunder,2025-08-12,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1474,Onkar Choudhary,2025-05-31,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1475,Jeremiah Sarna,2025-12-19,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1476,Vasudha Mohanty,2025-11-03,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1477,Ridhi Balay,2026-04-16,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1478,Warinder Pingle,2025-11-18,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1479,Hamsini Patil,2025-12-15,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1480,Jason Sem,2026-01-25,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1481,Eiravati Ranganathan,2025-12-03,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1482,Sai Sachar,2025-08-16,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1483,Libni Sethi,2025-09-26,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1484,Ganga Chandra,2025-08-31,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1485,Pallavi Chacko,2026-04-16,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1486,Yauvani Boase,2025-08-08,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1487,Gayathri Dhaliwal,2026-02-26,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1488,Utkarsh Karnik,2025-10-04,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1489,Yashasvi Bhatnagar,2025-09-27,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1490,Bhavya Banik,2025-06-08,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1491,Jhalak Wali,2025-10-04,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1492,Divya Nigam,2025-10-22,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1493,Hema Morar,2025-07-03,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1494,Jatin Kamdar,2025-07-20,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1495,Eiravati Kala,2025-12-05,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1496,Lakshmi Anne,2025-12-19,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1497,Aadi Sabharwal,2025-11-27,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1498,Charles Narayan,2026-03-27,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1499,Vincent Nanda,2026-01-23,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1500,Vamakshi Dhillon,2025-08-29,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1501,Darika Chaudhry,2026-02-21,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1502,Champak Sandhu,2025-11-03,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1503,Chakrika Sule,2025-06-12,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1504,Gautam Bala,2025-05-24,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1505,Neha Golla,2026-05-21,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1506,Nimrat Dyal,2025-10-10,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1507,Yashvi Dhar,2026-02-21,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1508,Riya Wable,2025-08-04,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1509,Farhan Chhabra,2025-06-19,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1510,Jatin Dugar,2025-11-22,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1511,Advika Hari,2026-02-24,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1512,Udyati Badami,2026-04-19,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1513,Megha Sawhney,2026-01-08,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1514,Om Kaul,2025-07-29,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1515,Ayush Deo,2025-08-10,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1516,Radhika Malhotra,2025-08-29,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1517,Suhani Saini,2025-08-15,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1518,Zinal Pant,2026-01-20,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1519,Tripti Hans,2025-06-23,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1520,David Ganesh,2025-07-12,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1521,Elijah Sinha,2025-10-04,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1522,Diya Pandit,2026-03-21,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1523,Bakhshi Mann,2025-12-23,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1524,Varsha Chhabra,2025-10-20,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1525,Ishanvi Ravel,2026-04-26,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1526,Joshua Sarma,2025-06-22,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1527,Daksh Pal,2025-06-19,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1528,Kai Gokhale,2026-04-17,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1529,Lucky Seth,2025-08-28,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1530,Dominic Nadig,2026-01-19,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1531,Aarna Roy,2025-12-12,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1532,Umang Mall,2026-02-26,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1533,Dominic Balan,2025-12-09,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1534,Warda Jaggi,2025-07-17,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1535,Praneel Char,2026-01-03,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1536,Jason Borah,2026-02-18,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1537,Yauvani Uppal,2025-12-20,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1538,Ekansh Shankar,2026-02-25,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1539,Ethan Sathe,2026-05-20,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1540,Andrew Minhas,2025-08-05,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1541,Eshana Amble,2026-05-20,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1542,Keya Shukla,2026-03-14,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1543,Januja Thaman,2025-05-25,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1544,Diya Mani,2025-06-10,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1545,Isaiah Bala,2026-03-17,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1546,Fitan Thakur,2025-11-29,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1547,Sathvik Agate,2026-05-04,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1548,Falak Kumer,2025-08-02,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1549,Dipta Bakshi,2026-01-02,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1550,Upkaar Devan,2026-03-14,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1551,Anjali Rastogi,2025-09-29,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1552,Kiaan Raju,2025-10-13,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1553,Qadim Shetty,2025-10-03,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1554,Janaki Rajagopalan,2026-01-14,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1555,Lekha Chaudhary,2025-10-10,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1556,Harshil Sanghvi,2025-05-23,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1557,Gagan Barman,2025-09-30,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1558,Garima Bhalla,2025-06-08,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1559,Radhika Peri,2025-08-20,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1560,Girish Dash,2025-12-24,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1561,Yachana Jhaveri,2025-07-03,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1562,Isha Panchal,2026-05-20,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1563,Xiti Biswas,2026-03-25,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1564,Oni Grover,2026-03-31,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1565,Xiti Wason,2026-02-21,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1566,Chandran Desai,2025-11-30,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1567,Leena Chakraborty,2025-06-11,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1568,Qarin Magar,2025-08-04,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1569,Ikshita Divan,2026-05-22,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1570,Sachi Grover,2025-06-02,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1571,Ekalinga Anand,2026-04-13,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1572,Daksh Bajaj,2026-04-04,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1573,Rehaan Kurian,2026-03-24,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1574,Kabir Anne,2026-01-29,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1575,Hema Karnik,2026-04-11,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1576,Ronith Palla,2026-04-11,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1577,Krishna Dutta,2026-03-10,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1578,Nicholas Lalla,2026-04-04,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1579,Advik Chandra,2025-06-07,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1580,Abha Savant,2025-07-14,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1581,Jacob Bumb,2025-07-31,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1582,Bhavna Lata,2026-02-13,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1583,Netra Kota,2025-10-11,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1584,Ekani Munshi,2025-07-20,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1585,Rachana Arora,2026-01-07,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1586,Omaja Subramaniam,2026-04-08,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1587,Ekbal Rajagopal,2025-10-15,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1588,Yashawini Morar,2025-12-20,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1589,Ekantika Oommen,2026-01-25,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1590,Mohammed Gandhi,2025-09-09,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1591,Qabil Arora,2026-04-22,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1592,Wishi Master,2025-06-08,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1593,Leena Edwin,2026-05-02,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1594,Warhi Bedi,2025-11-09,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1595,Qushi Joshi,2025-06-17,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1596,Samaksh Dhillon,2026-03-09,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1597,Daniel Kala,2025-08-28,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1598,Hritik Varma,2026-03-18,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1599,Chanchal Thaker,2026-04-21,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1600,Bhavini Bhatnagar,2025-10-31,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1601,Siddharth Uppal,2026-02-10,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1602,Nachiket Sen,2025-11-03,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1603,Indali Naidu,2025-09-05,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1604,Rushil Sarma,2025-11-28,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1605,Lohit Bose,2026-04-26,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1606,Damini Amble,2025-12-03,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1607,Noah Tank,2025-06-08,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1608,Bimala Ghose,2026-03-05,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1609,Gautami Sawhney,2025-10-21,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1610,Amruta Mohanty,2026-04-30,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1611,Naveen Bir,2025-09-25,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1612,Aditya Rai,2025-10-11,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1613,Atharv Bedi,2025-11-23,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1614,Aarav Bahl,2025-12-28,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1615,Faris Keer,2025-11-19,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1616,Lucky Char,2025-10-27,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1617,Krishna Parmar,2025-07-01,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1618,Sara Mannan,2025-08-13,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1619,Falguni Bora,2026-04-10,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1620,Tanvi Deshpande,2025-08-23,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1621,Hiral Nadkarni,2025-12-03,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1622,Rachana Bhardwaj,2026-04-11,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1623,Laksh Divan,2025-08-13,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1624,Siya Raman,2026-03-21,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1625,Udant Sharma,2025-06-29,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1626,Zashil Dutta,2026-03-21,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1627,Yutika Bhattacharyya,2026-03-10,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1628,Samuel Varghese,2025-07-11,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1629,Deepa Bajaj,2025-12-26,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1630,Tarak Contractor,2026-03-03,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1631,Anvi Ramesh,2025-06-09,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1632,Unnati Khosla,2025-10-31,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1633,Ishaan Patel,2026-03-10,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1634,Osha Khanna,2025-10-16,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1635,Sarthak Mangal,2026-03-16,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1636,Ekaraj Walia,2026-02-01,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1637,Maya Chatterjee,2026-03-09,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1638,Gagan Chada,2025-07-28,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1639,Devansh Mital,2026-03-13,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1640,Yuvraj Sehgal,2026-03-20,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1641,Udyati Sarraf,2025-08-11,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1642,Ekiya Bumb,2025-09-28,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1643,Urishilla Mohanty,2025-06-20,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1644,Yadavi Joshi,2025-06-11,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1645,Jyoti Jayaraman,2026-04-29,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1646,Siya Chana,2026-01-18,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1647,Saanvi Taneja,2026-05-02,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1648,Kabir Amble,2025-06-11,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1649,Edhitha Mann,2026-03-17,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1650,Ojasvi Lala,2025-06-17,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1651,Meghana Bhandari,2025-12-22,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1652,Yashodhara Narula,2025-09-28,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1653,Gautami Nadkarni,2025-08-11,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1654,Vansha Kara,2025-07-22,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1655,Ryan Cherian,2026-02-22,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1656,Akshay Gour,2026-02-12,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1657,Pavani Sem,2026-03-24,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1658,Nathaniel Chokshi,2025-08-22,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1659,Siya Mukhopadhyay,2025-05-24,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1660,Udant Mani,2026-04-25,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1661,Viraj Mistry,2026-05-17,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1662,Harsh Chaudhari,2025-07-17,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1663,Harish Sangha,2025-09-11,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1664,Omya Sarin,2025-12-14,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1665,Ikshita Dada,2025-07-31,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1666,Madhav Bhatti,2025-09-09,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1667,Omaja Raghavan,2025-07-21,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1668,Om Behl,2025-07-05,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1669,Jeevika Bhargava,2025-11-05,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1670,Kamala Sarna,2026-04-09,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1671,Raghav Madan,2025-07-29,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1672,Ishani Srinivas,2025-10-08,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1673,Tanmayi Dhillon,2026-01-28,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1674,Anay Bera,2025-12-14,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1675,Agastya Dugar,2026-05-06,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1676,Mugdha Dhar,2025-05-26,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1677,Bhavini Guha,2025-08-24,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1678,Imaran Dayal,2026-05-02,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1679,Ekbal Borra,2025-09-17,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1680,Balveer Zacharia,2026-03-02,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1681,Caleb Korpal,2026-03-23,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1682,Mugdha Bhatia,2025-07-01,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1683,Faris Ganesh,2026-01-31,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1684,Elijah Mital,2025-11-04,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1685,Champak Sani,2026-05-03,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1686,Madhavi Korpal,2026-01-17,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1687,Atharv Khare,2026-04-18,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1688,Bakhshi Chana,2025-06-28,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1689,Ekapad Sunder,2025-12-25,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1690,Ekaraj Chaudry,2026-01-05,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1691,William Pillai,2025-10-13,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1692,Sanya Sodhi,2026-01-09,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1693,Rishi Chander,2025-11-20,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1694,Shaurya Chacko,2026-01-31,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1695,Brijesh Sha,2025-10-18,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1696,Neel Bhatt,2025-12-25,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1697,Lajita Jain,2026-01-14,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1698,Farhan Bail,2026-05-23,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1699,Vinaya Sastry,2025-11-14,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1700,Kritika Ravi,2025-11-11,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1701,Hitesh Andra,2026-04-15,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1702,Unnati Pillai,2026-03-22,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1703,Wahab Kamdar,2025-07-27,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1704,Meera Mander,2025-10-26,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1705,Gabriel Srivastava,2025-07-30,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1706,Ekaraj Rama,2025-09-19,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1707,Jeevika Krish,2025-12-27,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1708,Tara Oak,2025-08-19,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1709,Onveer Balasubramanian,2025-11-28,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1710,Yatin Kapadia,2025-12-18,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1711,Oni Sharaf,2026-04-06,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1712,Omya Kunda,2025-10-01,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1713,Brijesh Narula,2025-09-14,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1714,Kamala Grewal,2025-08-17,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1715,Krish Pant,2026-04-23,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1716,Vedika Dewan,2025-11-12,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1717,Zansi Ravi,2026-05-14,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1718,Om Deol,2026-05-10,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1719,Jyoti Kala,2025-10-31,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1720,Neelima Kala,2025-11-24,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1721,Forum Ramesh,2026-05-08,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1722,Owen Comar,2025-08-14,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1723,Nachiket Saha,2025-06-13,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1724,Charan Iyer,2026-03-03,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1725,Wyatt Chokshi,2025-10-05,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1726,Riya Saraf,2025-09-16,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1727,Advaith Garde,2026-03-09,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1728,Saksham Ahluwalia,2025-11-24,Madhu Babu Pension Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1729,Pahal Tara,2025-10-30,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1730,Mekhala Desai,2026-04-11,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1731,Upasna Tata,2025-09-06,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1732,Indrajit Sagar,2025-11-01,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1733,Lavanya Padmanabhan,2026-03-11,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1734,Pahal Sur,2026-05-03,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1735,Siya Soman,2025-08-15,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1736,Urvi Handa,2026-04-27,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1737,Sara Devan,2025-07-01,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1738,Noah Kannan,2025-10-30,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1739,Anirudh Kala,2025-07-24,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1740,Gaurika Pandit,2025-09-29,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1741,Chandani Sur,2025-09-04,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1742,Megha Pradhan,2025-06-26,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1743,Pavani Krishnan,2025-12-13,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1744,Chandani Varkey,2026-05-15,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1745,Lila Sankaran,2025-08-15,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1746,Wridesh Krishnamurthy,2026-05-11,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1747,Anay Acharya,2025-08-25,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1748,Om Bhandari,2026-02-27,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1749,Guneet Yogi,2026-04-27,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1750,Anika Chatterjee,2025-09-25,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1751,Gautami Radhakrishnan,2026-03-30,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1752,Lakshit Devi,2025-08-22,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1753,Harini Dash,2025-07-16,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1754,Dipta Sarkar,2026-01-15,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1755,Jyoti Bobal,2025-11-26,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1756,Banjeet Bawa,2025-08-04,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1757,Orinder Bir,2026-02-06,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1758,Balveer Comar,2026-01-27,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1759,Utkarsh Barad,2026-04-26,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1760,Reva Setty,2025-12-17,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1761,Deepa Prashad,2025-06-27,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1762,Banjeet Venkataraman,2025-10-04,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1763,Qarin Reddy,2025-11-04,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1764,Oviya Parekh,2025-09-27,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1765,Ekansh Barad,2026-02-04,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1766,Tanveer Bala,2026-02-04,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1767,Owen D’Alia,2026-01-23,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1768,Manbir Walla,2025-11-01,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1769,Arya Sandal,2026-01-30,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1770,Pallavi Wali,2025-08-21,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1771,Eesha Savant,2025-05-27,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1772,Meghana Bhakta,2026-02-22,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1773,Krisha Ganguly,2025-12-16,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1774,Wridesh Ram,2025-12-08,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1775,Qushi Bhargava,2025-06-19,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1776,Siddharth Barad,2026-01-22,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1777,Saksham Divan,2025-11-23,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1778,Gabriel Shan,2026-02-15,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1779,Ekantika Kaul,2026-04-05,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1780,Lila Jayaraman,2026-01-01,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1781,Kiaan Bedi,2026-03-10,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1782,Sarthak Krish,2026-03-01,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1783,Nikita Garg,2025-07-20,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1784,Nandini Parsa,2026-05-17,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1785,Nidhi Sur,2025-09-06,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1786,Banjeet Ramesh,2025-06-03,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1787,Owen Khosla,2025-11-18,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1788,Aadhya Boase,2026-02-23,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1789,Guneet Lad,2025-08-20,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1790,Xavier Mann,2025-08-12,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1791,Naveen Kaur,2025-12-27,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1792,Hamsini Subramanian,2025-11-30,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1793,Kashvi Ramachandran,2025-07-24,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1794,Aadi Sinha,2026-01-16,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1795,Kalpit Kala,2026-05-14,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1796,Dalaja Pathak,2025-06-28,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1797,Gaurangi Sinha,2025-08-02,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1798,Ekanta Bawa,2025-09-04,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1799,Kalpit Gulati,2025-09-08,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1800,Yashica Sastry,2025-11-12,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1801,Prisha Kamdar,2025-07-21,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1802,Yashvi Barad,2026-03-08,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1803,Idika Mishra,2025-06-06,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1804,Aadi Lall,2026-01-10,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1805,Vaishnavi Krishnamurthy,2026-01-16,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1806,Kalpit Srinivasan,2025-11-13,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1807,Dhriti Karan,2025-08-22,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1808,Aashi Iyengar,2026-03-07,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1809,Arin Thaker,2025-08-22,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1810,Jhalak Dora,2025-12-10,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1811,Jeet Lala,2025-11-08,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1812,Lucky Sant,2026-05-21,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1813,Zayan Prasad,2025-08-04,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1814,Kavya Chacko,2026-02-21,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1815,Udyati Dutt,2026-05-01,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1816,Lopa Atwal,2025-11-22,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1817,Michael Kohli,2025-08-27,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1818,Tanveer Chaudhry,2025-07-25,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1819,Harinakshi Varkey,2025-09-23,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1820,Jagat Ramanathan,2025-11-04,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1821,Nirja Pandya,2025-12-29,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1822,Chatresh Talwar,2025-12-06,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1823,Champak Bhargava,2025-10-21,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1824,Jacob Kibe,2025-10-15,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1825,Maanav Dube,2025-10-08,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1826,Gaurangi Ramanathan,2025-09-13,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1827,Hemal Cheema,2026-02-13,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1828,Yutika Pall,2025-11-05,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1829,Anthony Bajwa,2025-10-02,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1830,Rehaan Yohannan,2025-11-18,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1831,Rachita Bajaj,2026-05-17,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1832,Aadhya Saha,2025-11-03,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1833,Bakhshi Deol,2026-04-01,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1834,Pratyush Chaudhry,2026-03-13,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1835,Ekiya Gola,2025-10-23,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1836,Aarnav Sodhi,2026-01-11,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1837,Chaaya Parmar,2026-01-20,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1838,Sara Deshpande,2025-11-21,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1839,Zilmil Verma,2025-09-29,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1840,Varenya Kalla,2025-08-04,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1841,Ikbal Dey,2025-12-20,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1842,Ojas Thakkar,2025-07-31,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1843,Urmi Baral,2025-06-19,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1844,Quincy Oza,2026-04-25,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1845,Varenya Karpe,2025-05-25,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1846,Pratyush Chandra,2025-11-26,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1847,Naksh Khatri,2026-04-05,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1848,Utkarsh Chanda,2026-01-28,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1849,Darsh Chauhan,2025-12-23,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1850,George Devi,2025-06-17,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1851,Pooja Mander,2026-01-29,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1852,Watika Dhar,2025-11-15,Mo Ghar (Rural Housing),Application is submitted. Waiting for the final approval from the department.,Neutral
+1853,Lipika Lal,2025-11-03,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1854,Lopa Tank,2026-05-05,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1855,Ati Puri,2025-06-12,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1856,Yagnesh Varghese,2025-07-18,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1857,Amaira Sawhney,2025-06-01,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1858,Kiaan Jhaveri,2025-05-29,KALIA Scheme (Farming Support),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1859,Isaiah Borra,2025-09-22,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1860,Inaya Kannan,2025-09-29,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1861,Dayita Rai,2025-10-09,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1862,Chavvi Hans,2025-06-13,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1863,Quincy Dhar,2025-11-18,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1864,Saksham Tata,2026-03-07,Madhu Babu Pension Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1865,Rachita More,2025-09-25,Madhu Babu Pension Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1866,Kavya Sani,2025-06-03,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1867,Adya Nair,2026-03-18,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1868,Jagvi Gulati,2025-06-21,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1869,Kashvi Wali,2025-07-22,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1870,Xiti Shanker,2025-08-12,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1871,Peter Mody,2026-04-17,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1872,Kritika Bir,2025-06-26,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1873,Janaki Bajwa,2025-12-01,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1874,Gautam Korpal,2025-08-05,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1875,Vyanjana Bumb,2026-03-16,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1876,Forum Salvi,2025-09-15,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1877,Jagvi Kala,2026-05-12,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1878,Guneet Tara,2025-08-19,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1879,Dalbir Dube,2025-07-12,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1880,Lipika Chakraborty,2025-12-23,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1881,Patrick Sawhney,2025-09-21,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1882,Anika Sethi,2025-12-03,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1883,Yasti Bains,2025-11-29,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1884,Patrick Dua,2025-11-29,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1885,Warjas Krishna,2025-06-22,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1886,Ayush Madan,2025-05-26,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1887,Jacob Loke,2025-06-20,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1888,Warhi Desai,2025-06-26,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1889,Nidra Vyas,2025-11-25,Mo Ghar (Rural Housing),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1890,Chakradhar Narayanan,2025-07-26,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1891,Kala Sem,2026-03-15,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1892,Wakeeta Gola,2025-11-06,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1893,Raagini Hayre,2026-04-05,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1894,Peter Reddy,2026-03-17,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1895,Kashish Khalsa,2026-04-07,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1896,Udyati Varughese,2025-05-27,Mo Ghar (Rural Housing),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1897,Vanya Datta,2026-01-14,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1898,Aradhana Rana,2025-12-06,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1899,Radhika Yadav,2025-06-01,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1900,Xavier Sanghvi,2026-02-05,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1901,Raksha Dua,2025-12-18,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1902,Dominic Panchal,2026-04-25,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1903,Quincy Bobal,2025-12-07,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1904,Upadhriti Raja,2026-02-16,Biju Swasthya Kalyan Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1905,Dakshesh Suri,2026-01-31,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1906,Oni Chander,2025-10-20,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1907,Gaurav Nori,2025-07-02,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1908,Arin Sule,2026-01-17,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1909,Rohan Nayak,2026-02-26,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1910,Megha Sachar,2025-11-18,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1911,Benjamin Kaur,2026-04-20,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1912,Samaksh Mital,2026-01-07,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1913,Darsh De,2025-07-25,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1914,Luke Boase,2025-07-02,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1915,Devika Kaur,2025-08-27,Madhu Babu Pension Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1916,Zayan Kari,2025-06-24,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1917,Oscar Brar,2025-06-27,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1918,Lakshit Raghavan,2026-01-13,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1919,Bhavya Kalita,2025-06-23,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1920,Forum Dada,2025-09-06,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1921,Yashodhara Bhakta,2025-12-31,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1922,Samaksh Kumar,2025-06-11,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1923,Vinaya Pandey,2026-03-01,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1924,Vansha Wali,2025-12-06,Mo Ghar (Rural Housing),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1925,Panini Parikh,2025-09-12,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1926,Pooja Purohit,2025-12-12,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1927,Vasatika Verma,2025-05-25,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1928,Thomas Sathe,2026-03-13,Madhu Babu Pension Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1929,Imaran Buch,2025-09-19,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1930,Hitesh Chaudhuri,2025-12-11,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1931,Janya Radhakrishnan,2025-07-02,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1932,Agastya Chanda,2025-12-10,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1933,Ekavir Comar,2025-07-21,Mo Ghar (Rural Housing),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1934,Ranveer Loyal,2025-12-17,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1935,Nirja Shankar,2026-02-21,KALIA Scheme (Farming Support),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1936,Mohini Khatri,2025-09-30,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1937,Darsh Hari,2026-05-01,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1938,Ekantika Bahri,2025-07-18,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1939,Chandran Dutta,2025-07-12,Madhu Babu Pension Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1940,Bhavani Keer,2025-11-19,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1941,Alexander Bera,2025-11-14,Mo Ghar (Rural Housing),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1942,Balveer Barman,2025-08-11,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1943,Atharv Ratti,2026-03-30,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1944,Banjeet Bose,2026-01-31,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1945,Lipika Trivedi,2025-10-10,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1946,Kai Devi,2025-05-23,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1947,Chanakya Basak,2025-05-30,Biju Swasthya Kalyan Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1948,Maanav Nori,2026-04-29,KALIA Scheme (Farming Support),Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1949,Kalpit Loyal,2025-11-10,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1950,Girindra Bir,2025-10-23,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1951,Zehaan Nadkarni,2025-12-24,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1952,Vrinda Vyas,2026-02-22,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1953,Siddharth Lal,2025-07-13,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1954,Finn Patel,2025-06-12,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1955,Aarnav Das,2025-07-22,Mo Ghar (Rural Housing),Excellent service! I received my benefits within a week without any hassle.,Positive
+1956,Ryan Sahota,2025-06-29,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1957,Frederick Batta,2026-05-21,KALIA Scheme (Farming Support),"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1958,Warjas Kothari,2026-02-27,KALIA Scheme (Farming Support),"The service is okay, but the user interface of the portal could be improved.",Neutral
+1959,Zayyan Contractor,2026-01-22,Madhu Babu Pension Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1960,Aditya Dube,2025-06-25,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1961,Avi Divan,2025-09-22,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1962,Wyatt Lad,2026-03-29,Biju Swasthya Kalyan Yojana,"The service is okay, but the user interface of the portal could be improved.",Neutral
+1963,Triveni Zacharia,2025-10-20,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1964,Tristan Maharaj,2025-10-11,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1965,Dalbir Sarkar,2025-10-12,Biju Swasthya Kalyan Yojana,Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1966,Anika Oza,2026-04-10,Biju Swasthya Kalyan Yojana,Excellent service! I received my benefits within a week without any hassle.,Positive
+1967,Frado Gour,2025-11-14,Mo Ghar (Rural Housing),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1968,Udarsh Mand,2025-06-28,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1969,Lopa Karan,2025-10-25,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1970,Aarush Modi,2026-03-08,KALIA Scheme (Farming Support),Application is submitted. Waiting for the final approval from the department.,Neutral
+1971,Ganga Natarajan,2026-01-06,Madhu Babu Pension Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1972,Manbir Rattan,2026-03-07,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1973,Nakul Rattan,2026-03-19,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1974,Lakshmi Koshy,2025-06-26,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1975,Nathan Sinha,2025-08-28,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+1976,Nidra Ravel,2025-10-16,Biju Swasthya Kalyan Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1977,Avni Seth,2026-03-02,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1978,Varsha Gola,2026-04-23,Biju Swasthya Kalyan Yojana,Extremely frustrated. My application has been stuck at the verification stage for 3 months.,Negative
+1979,Qadim Jaggi,2026-03-23,KALIA Scheme (Farming Support),The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1980,Krishna Dara,2025-10-05,Biju Swasthya Kalyan Yojana,Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1981,Lucky Dave,2025-12-07,Madhu Babu Pension Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1982,Ekani Som,2025-11-15,Mo Ghar (Rural Housing),System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1983,Devika Prabhakar,2026-02-05,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1984,Samaksh Rao,2026-02-04,KALIA Scheme (Farming Support),Excellent service! I received my benefits within a week without any hassle.,Positive
+1985,Upadhriti Handa,2025-08-14,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1986,Vidhi Maharaj,2026-04-25,KALIA Scheme (Farming Support),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1987,Zaitra Mistry,2025-05-29,KALIA Scheme (Farming Support),Very helpful scheme. The online portal works smoothly and the staff guided me well.,Positive
+1988,Hamsini Viswanathan,2025-09-12,Mo Ghar (Rural Housing),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1989,Yachana Bobal,2026-02-13,Biju Swasthya Kalyan Yojana,Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1990,Thomas Kant,2025-08-15,Madhu Babu Pension Yojana,"The scheme is good, but the local office takes a little extra time to verify documents.",Neutral
+1991,Ekavir Kaur,2025-12-11,Mo Ghar (Rural Housing),The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1992,Onveer Balasubramanian,2025-06-17,Madhu Babu Pension Yojana,System error is showing every time I try to link my biometric details. Please resolve this urgently.,Negative
+1993,Yochana Mani,2025-09-11,KALIA Scheme (Farming Support),Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1994,Vinaya Chander,2026-02-27,Biju Swasthya Kalyan Yojana,The website is completely down. I am unable to upload my income certificate for eligibility.,Negative
+1995,Anita Sura,2026-03-28,Biju Swasthya Kalyan Yojana,Smooth process. Thank you to the administration for resolving my application quickly.,Positive
+1996,Abeer Soni,2026-01-30,Mo Ghar (Rural Housing),Highly satisfied. The cashless system saved my family during a medical emergency.,Positive
+1997,Benjamin Nagarajan,2026-02-24,Madhu Babu Pension Yojana,The local center officers are demanding extra paperwork that isn't mentioned in the guidelines.,Negative
+1998,Yashasvi Prabhu,2026-04-17,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
+1999,Chatura Dar,2026-01-06,Biju Swasthya Kalyan Yojana,Application is submitted. Waiting for the final approval from the department.,Neutral
+2000,Eesha Nagarajan,2025-11-07,KALIA Scheme (Farming Support),Registered successfully last week. Looking forward to receiving the first update.,Neutral
